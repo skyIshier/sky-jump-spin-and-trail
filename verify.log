@@ -1,0 +1,4 @@
+PASS 360 directions, reversal, camera, release, raw input, mode exclusions
+PASS stock bone position and trail ring buffer writes
+PASS automatic jump flag propagation, ordinary planned jumps excluded before and after, continued emission through steering
+PASS two stock trail submissions, remote avatar, fixed position, landing and ordinary jump exclusions
